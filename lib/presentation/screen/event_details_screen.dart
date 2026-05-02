@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:local_event/domain/entities/event.dart';
+import 'package:local_event/presentation/core/utils/catagory_colors.dart';
 import 'package:local_event/presentation/provider/event_provider.dart';
+import 'package:local_event/presentation/widget/event_map_widget.dart';
+import 'package:local_event/presentation/widget/info_card.dart';
 import 'package:provider/provider.dart';
 
 class EventDetailsScreen extends StatelessWidget {
